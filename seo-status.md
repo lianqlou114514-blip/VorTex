@@ -1,7 +1,7 @@
 # VorTex 搜索引擎推送结果
 
-- 时间: 2026-12-05 18:05:12 UTC
-- 运行: https://github.com/lianqlou114514-blip/VorTex/actions/runs/47551579035
+- 时间: 2026-12-06 00:10:25 UTC
+- 运行: https://github.com/lianqlou114514-blip/VorTex/actions/runs/47586319134
 - 提交页面数: 9
 - IndexNow key: `c4e91a7f2b6d48305e9a1c7f35b8d2064e` → `https://lianqlou114514-blip.github.io/VorTex/c4e91a7f2b6d48305e9a1c7f35b8d2064e.txt`
 
@@ -11,7 +11,7 @@
 |---|---|---|---|
 | `https://api.indexnow.org/indexnow` | POST | 200 |  |
 | `https://www.bing.com/indexnow` | POST | 200 |  |
-| `https://yandex.com/indexnow` | POST | -1 | RemoteDisconnected: Remote end closed connection without response |
+| `https://yandex.com/indexnow` | POST | 422 | {   "success":false,   "invalidUrlList":     [       "https://lianqlou114514-blip.github.io/VorTex/",       "h |
 | `https://search.seznam.cz/indexnow` | POST | 200 |  |
 | `https://www.google.com/ping?sitemap=https://lianqlou114514-blip.github.io/VorTex/sitemap.xml` | GET | 404 | <HTML> <HEAD> <TITLE>Sitemaps ping is deprecated. See https://developers.google.com/search/blog/2023/06/sitema |
 | `https://www.bing.com/ping?sitemap=https://lianqlou114514-blip.github.io/VorTex/sitemap.xml` | GET | 410 |  |

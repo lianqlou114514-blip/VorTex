@@ -1,7 +1,7 @@
 # VorTex 搜索引擎推送结果
 
-- 时间: 2026-12-13 17:54:02 UTC
-- 运行: https://github.com/lianqlou114514-blip/VorTex/actions/runs/49143336473
+- 时间: 2026-12-14 07:59:12 UTC
+- 运行: https://github.com/lianqlou114514-blip/VorTex/actions/runs/49239909435
 - 提交页面数: 9
 - IndexNow key: `c4e91a7f2b6d48305e9a1c7f35b8d2064e` → `https://lianqlou114514-blip.github.io/VorTex/c4e91a7f2b6d48305e9a1c7f35b8d2064e.txt`
 
@@ -15,9 +15,9 @@
 | `https://search.seznam.cz/indexnow` | POST | 200 |  |
 | `https://www.google.com/ping?sitemap=https://lianqlou114514-blip.github.io/VorTex/sitemap.xml` | GET | 404 | <HTML> <HEAD> <TITLE>Sitemaps ping is deprecated. See https://developers.google.com/search/blog/2023/06/sitema |
 | `https://www.bing.com/ping?sitemap=https://lianqlou114514-blip.github.io/VorTex/sitemap.xml` | GET | 410 |  |
-| `key file` | GET | 200 | c4e91a7f2b6d48305e9a1c7f35b8d2064e  |
-| `site root` | GET | 200 | <!DOCTYPE html> <html lang="en" dir="ltr"> <head> <meta charset="utf-8"> <meta name="viewport" content="width= |
-| `sitemap` | GET | 200 | <?xml version="1.0" encoding="UTF-8"?> <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"         xml |
+| `key file` | GET | 200 |  |
+| `site root` | GET | 200 |  |
+| `sitemap` | GET | 200 |  |
 | `llms.txt` | GET | 200 | # VorTex  > A pure-Java Android floating-panel UI study (Bingxi / 冰昔 style). No XML layouts, no dependencies.  |
 
 ## 提交的 URL

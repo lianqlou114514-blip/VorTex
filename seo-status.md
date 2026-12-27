@@ -1,7 +1,7 @@
 # VorTex 搜索引擎推送结果
 
-- 时间: 2026-12-27 19:51:03 UTC
-- 运行: https://github.com/lianqlou114514-blip/VorTex/actions/runs/52162453809
+- 时间: 2026-12-27 23:58:42 UTC
+- 运行: https://github.com/lianqlou114514-blip/VorTex/actions/runs/52191517776
 - 提交页面数: 9
 - IndexNow key: `c4e91a7f2b6d48305e9a1c7f35b8d2064e` → `https://lianqlou114514-blip.github.io/VorTex/c4e91a7f2b6d48305e9a1c7f35b8d2064e.txt`
 
@@ -42,4 +42,4 @@
 | Bing | `site:lianqlou114514-blip.github.io/VorTex` | 200 | no |
 | Bing 标题 | `site:lianqlou114514-blip.github.io/VorTex` | 200 | no |
 | Google | `site:lianqlou114514-blip.github.io/VorTex` | 200 | no |
-| DuckDuckGo | `site:lianqlou114514-blip.github.io/VorTex` | -1 | no |
+| DuckDuckGo | `site:lianqlou114514-blip.github.io/VorTex` | 202 | no |
